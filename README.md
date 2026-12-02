@@ -83,37 +83,21 @@ Created an illustrative workflow demonstrating how AI can support business intel
 
 ## Technical Skills & Tools
 
-**Business Intelligence & Visualization**
-- Sigma Computing
-- Tableau
-- Power BI
-- Microsoft Excel
-- KPI Dashboards & Executive Reporting
+**Business Intelligence & Visualization:** Sigma Computing, Tableau, Power BI, Looker, Advanced Excel, PowerPoint, KPI Dashboards & Executive Reporting
 
-**Data Analytics & Modeling**
-- Customer Segmentation & ICP Development
-- Revenue & Marketing Performance Analysis
-- Lead Scoring & Prioritization
-- Data Cleaning, Enrichment & Validation
-- SQL Fundamentals
-- Data Visualization & Analytical Storytelling
+**Data Analytics & Modeling:** SQL, Data Analysis, Customer Segmentation & ICP Development, Account & Lead Scoring, Revenue & Marketing Performance Analysis, Measurement & A/B Testing, Data Cleaning, Enrichment & Validation, Alteryx, Data Storytelling
 
-**Market & Competitive Intelligence**
-- Salesforce
-- PitchBook
-- ZoomInfo
-- D&B Hoovers
-- S&P Global
-- MarkLines
-- IBISWorld
-- Omdia
+**CRM & Market Intelligence Platforms:** Salesforce, CRM, PitchBook, ZoomInfo, D&B Hoovers, S&P Global Mobility, MarkLines, IBISWorld, Omdia, Competitive Intelligence
 
-**AI & Analytical Productivity**
-- Claude AI
-- ChatGPT
-- AI-Assisted Research & Analysis
-- Sigma MCP Connector
-- Analytical Workflow Optimization
+**Economic & Market Data Sources:** FRED, Federal Reserve, BLS, BEA, U.S. Census Bureau, NAICS, SEC EDGAR, ISM, Conference Board, UMich Surveys, NFDA, Wells Fargo
+
+**Research & Survey Tools:** Qualtrics, Forsta (Confirmit/FocusVision), Medallia
+
+**AI & Analytical Productivity:** Claude AI, ChatGPT, Sigma MCP Connector, AI-Assisted Research & Analysis, Analytical Workflow Optimization
+
+**Media Planning & Audience Research:** Nielsen, Kantar (TNS/Mediascope), Comscore, MRI, @Plan, MediaOcean, Jira
+
+---
 
 ---
 
