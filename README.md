@@ -1,3 +1,4 @@
+![Portfolio cover](GitHub_Portfolio_Cover_1280x640.png)
 # Ash Bezliudko | Data Analytics Portfolio
 
 **Business Intelligence | Marketing Analytics | Customer Insights | Market Research**
