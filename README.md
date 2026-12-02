@@ -64,7 +64,7 @@ Developed an illustrative analytical dashboard to evaluate customer acquisition 
 ![Revenue Analytics Dashboard](03_revenue_dashboard.png)
 
 ### 4. AI-Assisted Business Intelligence
-![AI-Assisted BI Dashboard](04_ai_bi_dashboard.png)
+
 **Skills:** AI-Assisted Analytics | KPI Validation | Business Reporting | Excel | Analytical Storytelling
 
 Created an illustrative workflow demonstrating how AI can support business intelligence, data exploration, and analytical decision-making.
